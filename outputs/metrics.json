@@ -1,0 +1,21 @@
+{
+  "selected_model": "Stacking",
+  "cv_r2": {
+    "Ridge": 0.9999958395629335,
+    "RandomForest (tuned)": 0.9982119501158037,
+    "HistGradientBoosting (tuned)": 0.9994293851741547,
+    "Stacking": 0.9999958402016944
+  },
+  "test": {
+    "R2": 0.9999961702470332,
+    "MAE": 0.24361682009816368,
+    "RMSE": 0.2863795962580728
+  },
+  "feature_importance": {
+    "rainfall_mm": 0.01568181647308881,
+    "soil_quality_index": 0.0030667433487508184,
+    "farm_size_hectares": 1.97672094372535,
+    "sunlight_hours": 5.977772058189205e-06,
+    "fertilizer_kg": 0.024210538238105418
+  }
+}
